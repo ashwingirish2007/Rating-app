@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', 'sans-serif';
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(216, 12%, 8%);
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: min(90%, 450px);
+    max-height: 480px;
+    height: auto;
+    background: linear-gradient(180deg, hsl(213, 19%, 20%), hsl(213, 25%, 12%));
+    border-radius: 20px;
+    position: relative;
+    padding: 70px 30px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.img{
+    width: 50px;
+    height: 50px;
+    background-color: hsl(217, 12%, 63%, .15);
+    padding: 5px;
+    padding-right: 4px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+.img img{
+    width: 25px;
+    height: 25px;
+}
+.text{
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    color: rgb(255, 255, 255);
+}
+.text h2{
+    margin: 0;
+    margin-top: 25px;
+    color: hsl(0, 100%, 100%);
+}
+.text p{
+    margin: 0;
+    margin-top: 10px;
+    line-height: 1.4;
+    font-size: 16px;
+    color: hsl(0, 6%, 76%);
+}
+#btn{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+}
+#btn button{
+    border: none;
+    border-radius: 50%;
+    width: clamp(40px, 10vw, 60px);
+    height: clamp(40px, 10vw, 60px);
+    font-size: clamp(14px, 3.5vw, 20px);
+    font-weight: bold;
+    background-color: hsl(217, 12%, 63%, .15);
+    color: hsl(0, 100%, 100%);
+    transition: 0.2s ease;
+}
+#btn button:hover{
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(213, 25%, 12%); 
+}
+
+
+.submit button{
+    background-color: hsl(25, 97%, 53%);
+    border: none;
+    width: 100%;
+    max-width: 390px;
+    height: 60px;
+    border-radius:50px;
+    font-size: 25px;
+    font-weight: bold;
+    color: hsl(0, 0%, 100%);
+    transition: .2s ease;
+}
+
+.submit button:hover{
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(213, 25%, 12%); 
+}
+
+
+#test{
+    font-size: 15px;
+    color: hsl(25, 97%, 53%);
+    display: flex;
+    justify-content: center;
+    background-color: hsl(217, 12%, 63%, .16);
+    align-items: center;
+    margin: 0 auto;
+
+    width: fit-content;
+    padding: 8px 16px;
+    border-radius: 22px;
+
+}
+
+#btn button.selected{
+    background-color: hsl(25, 97%, 53%);;
+}
+
+#h4{
+    color: hsl(0, 100%, 100%);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+
+}
+#final-img{
+    display: block;
+    margin: 0 auto;
+
+}
+button.active{
+    background: hs;
+}
+.final{
+
+    margin: 0 auto;
+    color: hsl(0, 6%, 76%);
+    text-align: center;
+    max-width: 380px;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+@media (max-width: 480px){
+    .container{
+        padding: 60px 20px 25px;
+    }
+
+    .text h2{
+        font-size: 22px;
+    }
+    .text p {
+        font-size: 14px;
+    }
+}
+
